@@ -1,0 +1,18 @@
+{
+  "quantity": "quantity",
+  "order_date": "order_date",
+  "price": "unit_price",
+  "review_text": "review_comment",
+  "review_score": "review_score",
+  "category": "payment_type",
+  "payment_value": "payment_value",
+  "status": "order_status",
+  "state": "customer_state",
+  "country": "customer_country",
+  "city": "customer_city",
+  "order_id": "order_id",
+  "customer_id": "customer_id",
+  "product_name": "product_name",
+  "payment_type": "category",
+  "product_id": "product_id"
+}
